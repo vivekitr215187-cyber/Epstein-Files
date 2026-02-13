@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Access - Bitcoin Support</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+.box {
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 15px;
+    display: inline-block;
+    margin-top: 30px;
+    max-width: 500px;
+}
+
+.btc-address {
+    background: black;
+    padding: 12px;
+    border-radius: 8px;
+    word-break: break-all;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: orange;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 10px;
+    width: 80%;
+}
+
+.notice {
+    background: rgba(255,0,0,0.2);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#premiumContent {
+    display: none;
+    margin-top: 20px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Exclusive Premium Research Access ON Epstein Files ??</h1>
+
+<div class="box">
+
+<p>
+To unlock premium digital Photos,Videos and Information, please send Bitcoin to the address below.
+After successfull payment confirmation, your access password will be provided.
+</p>
+
+<h3>Send Bitcoin To:</h3>
+
+<div class="btc-address" id="btcAddress">
+bc1qkfaz3cxvuk2m062e3p8g3ec3zvvfscvt0qn6uw
+</div>
+
+<button onclick="copyAddress()">Copy Address</button>
+
+<p style="margin-top:20px;">Scan QR Code:</p>
+
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=bc1qkfaz3cxvuk2m062e3p8g3ec3zvvfscvt0qn6uw" alt="QR Code">
+
+<div class="notice">
+1. Minimum Payment Required: <b>1 BTC</b><br>
+2. After payment is successfully confirmed on blockchain,<br>
+ Password will be displayed<br>
+3. IF YOUR PAYMENT MORE THAN 1BTC LIKE 100 BTC YOU GET EXTRA RESORCES.<br>
+4. password will be appear class wise like your btc amount.
+
+</div>
+
+<hr style="margin:25px 0; opacity:0.3;">
+
+<h3>Enter Access Password:</h3>
+
+<input type="password" id="passwordInput" placeholder="Enter password">
+<br>
+<button onclick="unlockContent()">Unlock</button>
+
+<div id="premiumContent">
+<h3>Premium Content Unlocked ?</h3>
+<p>
+Welcome to the exclusive research area.  
+https://www.justice.gov/epstein.
+</p>
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Premium Access | Bitcoin Supported
+</div>
+
+</div>
+
+<script>
+
+function copyAddress() {
+    var text = document.getElementById("btcAddress").innerText;
+    navigator.clipboard.writeText(text);
+    alert("Bitcoin Address Copied!");
+}
+
+function unlockContent() {
+    var password = document.getElementById("passwordInput").value;
+
+    if(password === "21517") {
+        document.getElementById("premiumContent").style.display = "block";
+    } else {
+        alert("Incorrect Password!");
+    }
+}
+
+</script>
+
+</body>
+</html>
